@@ -1,0 +1,6 @@
+98,anurag,45,male
+99,raj,23,male
+15,viraj,55,male
+120,om ,19,female
+121,arnav,59,malw
+122,wljdnsc,432,ikm
